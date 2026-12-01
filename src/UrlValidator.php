@@ -22,7 +22,7 @@ class UrlValidator extends YiiUrlValidator
             if ($pattern === $this->pattern) {
                 throw new InvalidConfigException(
                     'Unable to enable allowSingleLabelHost: installed yii2 version '
-                    . 'uses an unrecognized default UrlValidator::$pattern.'
+                    . 'uses an unrecognized default UrlValidator::$pattern.',
                 );
             }
             $this->pattern = $pattern;
