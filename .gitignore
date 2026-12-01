@@ -5,3 +5,4 @@
 .phpunit.cache
 coverage.xml
 .php-cs-fixer.cache
+/composer.lock
