@@ -1,9 +1,10 @@
 # Yii2 Url Validator
 
-[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-url-validator/v/stable)](https://packagist.org/packages/horat1us/yii2-url-validator)
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-url-validator/version)](https://packagist.org/packages/horat1us/yii2-url-validator)
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-url-validator/downloads)](https://packagist.org/packages/horat1us/yii2-url-validator)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-url-validator/actions/workflows/php.yml/badge.svg?branch=main)](https://github.com/horat1us-oss/yii2-url-validator/actions/workflows/php.yml)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-url-validator/branch/main/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-url-validator)
 [![License](https://poser.pugx.org/horat1us/yii2-url-validator/license)](https://packagist.org/packages/horat1us/yii2-url-validator)
-[![PHP Tests](https://github.com/horat1us-oss/yii2-url-validator/actions/workflows/php.yml/badge.svg)](https://github.com/horat1us-oss/yii2-url-validator/actions/workflows/php.yml)
 
 Drop-in replacement for Yii2 `UrlValidator` that can accept single-label hosts such as
 `http://localhost:8000/`, which the stock validator rejects.

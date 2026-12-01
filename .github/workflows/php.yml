@@ -1,4 +1,4 @@
-name: PHP Composer
+name: Test & Lint
 
 on:
   push:
@@ -21,8 +21,7 @@ jobs:
         uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php-versions }}
-          ini-values: "post_max_size=128M"
-          coverage: pcov
+          coverage: xdebug
 
       - name: Check PHP Version
         run: |
@@ -40,7 +39,6 @@ jobs:
           key: ${{ runner.os }}-php-${{ matrix.php-versions }}-${{ hashFiles('**/composer.lock') }}
           restore-keys: |
             ${{ runner.os }}-php-${{ matrix.php-versions }}-
-
       - name: Install dependencies
         if: steps.composer-cache.outputs.cache-hit != 'true'
         run: composer install --prefer-dist --no-progress

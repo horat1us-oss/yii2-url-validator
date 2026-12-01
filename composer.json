@@ -4,11 +4,11 @@
   "type": "library",
   "require": {
     "php": ">=8.4",
-    "yiisoft/yii2": "^2.0.15"
+    "yiisoft/yii2": "^2.0.53"
   },
   "require-dev": {
-    "horat1us/yii2-asset-free": "^1.0",
-    "phpunit/phpunit": "^13.0",
+    "horat1us/yii2-asset-free": "^1.0.1",
+    "phpunit/phpunit": "^13.4",
     "squizlabs/php_codesniffer": "^4.0"
   },
   "license": "MIT",
@@ -26,12 +26,12 @@
       "php": "8.4.1"
     },
     "allow-plugins": {
-      "yiisoft/yii2-composer": false
+      "yiisoft/yii2-composer": true
     }
   },
   "scripts": {
-    "lint": "./vendor/bin/phpcs --standard=PSR12 ./src ./tests",
-    "phpcbf": "./vendor/bin/phpcbf --standard=PSR12 ./src ./tests",
+    "lint": "./vendor/bin/phpcs --standard=PSR2 ./src ./tests",
+    "phpcbf": "./vendor/bin/phpcbf --standard=PSR2 ./src ./tests",
     "test": "./vendor/bin/phpunit",
     "cover": "./vendor/bin/phpunit --coverage-clover=coverage.xml"
   },
