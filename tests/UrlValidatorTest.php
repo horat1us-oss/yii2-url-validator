@@ -198,7 +198,7 @@ class UrlValidatorTest extends TestCase
     public function testClientOptionsUseRelaxedPattern(): void
     {
         $validator = new UrlValidator(['allowSingleLabelHost' => true,]);
-        $pattern = (string)$validator->getClientOptions(new UrlModel(), 'url')['pattern'];
+        $pattern = (string) $validator->getClientOptions(new UrlModel(), 'url')['pattern'];
 
         self::assertStringContainsString(UrlValidator::SINGLE_LABEL_HOST, $pattern);
         self::assertStringNotContainsString('{schemes}', $pattern);
@@ -209,7 +209,7 @@ class UrlValidatorTest extends TestCase
     public function testClientOptionsUseStockPatternWhenFlagIsDisabled(): void
     {
         $validator = new UrlValidator();
-        $pattern = (string)$validator->getClientOptions(new UrlModel(), 'url')['pattern'];
+        $pattern = (string) $validator->getClientOptions(new UrlModel(), 'url')['pattern'];
 
         self::assertStringContainsString(UrlValidator::MULTI_LABEL_HOST, $pattern);
         self::assertSame(0, preg_match($pattern, 'http://localhost:8000/'));
