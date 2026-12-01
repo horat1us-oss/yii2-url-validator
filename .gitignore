@@ -6,3 +6,4 @@
 coverage.xml
 .php-cs-fixer.cache
 /composer.lock
+.phpunit.cache/
